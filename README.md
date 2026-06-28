@@ -1,4 +1,3 @@
-# [M.Kart]
 
 IT-teknolog studerende  
 Netværk · Indlejrede Systemer · IoT · Sikkerhed
